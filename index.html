@@ -110,7 +110,7 @@ button{
 <div id="nameHint">⚠️ Phải nhập tên trước khi làm bài.</div>
 </div>
 
-<div id="timer">⏳ 20:00</div>
+<div id="timer">⏳ 25:00</div>
 
 <div id="quiz"></div>
 
@@ -147,180 +147,180 @@ function shuffle(arr){
 
 // 📚 DATA
 let originalQuestions = [
-{
-    question: "A good leader should lead ______ by following the same rules that everyone else must follow.",
-    options: ["in quality", "by example", "with potential", "for benefit"],
+ {
+    question: "To ______ caused by rapid urbanization, such as inadequate infrastructure and a shortage of affordable housing, local authorities must develop effective solutions.",
+    options: ["preserve traditions", "address challenges", "maintain existing conditions", "create further obstacles"],
     answer: 1
   },
   {
-    question: "The student always follows school rules, works hard and helps her classmates. Her behaviour is truly ______.",
-    options: ["applicable", "effortless", "specific", "exemplary"],
+    question: "The significant growth in the number of domestic tourists has begun to ______ local water supplies, which are now barely sufficient to meet demand.",
+    options: ["safeguard", "preserve", "maintain", "put pressure on"],
     answer: 3
   },
   {
-    question: "These real-life situations clearly ______ how artificial intelligence can help people in their daily lives.",
-    options: ["exemplify", "disqualify", "personalise", "engage"],
+    question: "Tourists who are conscious of their environmental footprint often choose eco-friendly forms of transportation. The phrase 'conscious of' is closest in meaning to ______.",
+    options: ["mindful of", "exposed to", "regarded as", "accustomed to"],
     answer: 0
   },
   {
-    question: "The school decided to punish the student who cheated as a warning to others. In other words, it wanted to ______ him.",
-    options: ["put effort into", "provide guidance for", "make an example of", "realise the potential of"],
+    question: "As the tourism industry shifts towards green tourism, many hotels have decided to ______, such as using energy-efficient equipment and reducing plastic waste, to minimize the impact of tourism on the environment.",
+    options: ["create employment opportunities", "preserve cultural heritage", "adopt sustainable practices", "expand commercial facilities"],
     answer: 2
   },
   {
-    question: "Refrigerators, washing machines and microwave ovens are common household ______.",
-    options: ["applications", "appliances", "qualifications", "specifications"],
+    question: "The initiative to raise awareness of air pollution and promote cycling is gaining traction, with more residents supporting it every month. The phrase 'gaining traction' is closest in meaning to ______.",
+    options: ["facing increasing opposition", "becoming more popular", "losing public support", "becoming less effective"],
     answer: 1
   },
   {
-    question: "Each ______ for the job must submit a CV and attend an interview with the personnel manager.",
-    options: ["applicant", "appliance", "application", "qualification"],
-    answer: 0
-  },
-  {
-    question: "This discount is only ______ to university students, so secondary school students cannot use it.",
-    options: ["engaging", "exemplary", "effortless", "applicable"],
+    question: "Now that the environmental protection plan has been officially approved, the government must ______ it by putting its proposed measures into action.",
+    options: ["reveal", "convey", "abandon", "implement"],
     answer: 3
   },
   {
-    question: "If you want to ______ a part-time job at this company, you must complete an online application form.",
-    options: ["engage in", "benefit from", "apply for", "put effort into"],
-    answer: 2
-  },
-  {
-    question: "Although the two products look similar, they differ considerably ______ quality. One breaks easily, while the other lasts for years.",
-    options: ["in", "on", "at", "to"],
+    question: "Despite financial difficulties, the local community has never abandoned its ______ to protecting cultural heritage for future generations.",
+    options: ["commitment", "opposition", "resistance", "objection"],
     answer: 0
   },
   {
-    question: "The runner was ______ from the competition because he had broken the rules.",
-    options: ["qualified", "engaged", "personalised", "disqualified"],
+    question: "The school has developed a ______ educational programme covering academic, social, emotional and physical development. It also integrates mental health education into the curriculum to foster social skills and enhance students' well-being.",
+    options: ["temporary", "limited", "comprehensive", "conventional"],
+    answer: 2
+  },
+  {
+    question: "Years of intensive farming have caused serious soil ______, resulting in a decline in soil fertility and agricultural productivity.",
+    options: ["resilience", "degradation", "preservation", "recovery"],
+    answer: 1
+  },
+  {
+    question: "The government hopes that investment in infrastructure will boost economic growth and create more employment opportunities. The word 'boost' is closest in meaning to ______.",
+    options: ["restrict", "prevent", "conceal", "increase"],
     answer: 3
   },
   {
-    question: "Our football team needs to win one more match to ______ for the final round of the competition.",
-    options: ["specify", "qualify", "analyse", "exemplify"],
+    question: "Although the new flood barriers cannot prevent storms from occurring, they can help ______ the detrimental effects of flooding on local communities.",
+    options: ["mitigate", "reveal", "intensify", "extend"],
+    answer: 0
+  },
+  {
+    question: "Although the construction project was already underway, the company had to ______ it ______ until additional funding became available.",
+    options: ["take – for granted", "bring – to life", "put – on hold", "keep – in mind"],
+    answer: 2
+  },
+  {
+    question: "Spending a year volunteering abroad helped Anna overcome obstacles and develop ______, allowing her to view social problems in a completely different way.",
+    options: ["a lasting prejudice", "a fresh perspective", "a growing concern", "a strict routine"],
     answer: 1
   },
   {
-    question: "Applicants must have a professional ______ in nursing before they can apply for this position.",
-    options: ["engagement", "specification", "qualification", "exemplification"],
-    answer: 2
+    question: "Although Emily had never baked a cake before, she decided to ______ baking to discover whether she enjoyed it.",
+    options: ["try her hand at", "give up on", "lose interest in", "object to"],
+    answer: 0
   },
   {
-    question: "If you want to improve your English, you should ______ to learn new words and practise speaking every day.",
-    options: ["make an example", "conduct an analysis", "make an effort", "fulfil your potential"],
-    answer: 2
-  },
-  {
-    question: "The students put a great deal of effort ______ preparing an engaging presentation on artificial intelligence.",
-    options: ["with", "for", "to", "into"],
+    question: "To ensure that he had enough money for emergencies, David decided to ______ a portion of his monthly salary instead of spending it.",
+    options: ["sell out", "give away", "use up", "set aside"],
     answer: 3
   },
   {
-    question: "The professional dancer performed the difficult movements ______, making them look easy and natural.",
-    options: ["effortlessly", "specifically", "personally", "potentially"],
-    answer: 0
+    question: "Among hundreds of advertisements on the website, one particularly colourful design immediately ______ and made Sarah stop scrolling to take a closer look.",
+    options: ["changed her mind", "escaped her attention", "caught her eye", "lost its appeal"],
+    answer: 2
   },
   {
-    question: "The teacher used interesting stories and interactive games to make the lesson more ______ and keep students interested.",
-    options: ["engaged", "engaging", "engagement", "engage"],
+    question: "______ the devastating typhoon, which had caused widespread destruction the previous week, relief agencies struggled to provide food and shelter because their resources were stretched thin.",
+    options: ["Well in advance of", "In the wake of", "In anticipation of", "In preparation for"],
     answer: 1
   },
   {
-    question: "Instead of simply giving lectures, teachers should engage with their students and encourage them to take an active part ______ classroom discussions.",
-    options: ["to", "from", "at", "in"],
+    question: "Heavy rainfall, ______ inadequate drainage systems, caused severe flooding throughout the city. The two factors together made the situation particularly serious, but local residents showed remarkable resilience during the recovery process.",
+    options: ["coupled with", "in contrast to", "in place of", "regardless of"],
+    answer: 0
+  },
+  {
+    question: "Regular physical exercise is widely ______ an effective way to improve both physical and mental health.",
+    options: ["opposed to", "exposed to", "accustomed to", "regarded as"],
     answer: 3
   },
   {
-    question: "After being in a relationship for five years, Linda got engaged ______ her boyfriend, and they are planning their wedding.",
-    options: ["with", "in", "to", "for"],
+    question: "The benefits of learning a foreign language ______ communication. Language learning can also improve memory, increase cultural awareness and create new career opportunities.",
+    options: ["rely on", "object to", "go beyond", "interfere with"],
     answer: 2
   },
   {
-    question: "Interactive learning activities have increased student ______, as more students now ask questions and join classroom discussions.",
-    options: ["engagement", "qualification", "specification", "effortlessness"],
+    question: "Having expected a warm welcome, the international student was taken aback by the unexpectedly rude behaviour of some local residents. The phrase 'taken aback by' is closest in meaning to ______.",
+    options: ["very surprised by", "deeply impressed by", "completely familiar with", "highly satisfied with"],
     answer: 0
   },
   {
-    question: "Your instructions are too general. Please be more ______ about the length, format and topic of the essay.",
-    options: ["effortless", "specific", "potential", "exemplary"],
+    question: "Many residents did not approve of the proposed factory because of its harmful emissions. They decided to publicly ______ its construction.",
+    options: ["contribute to", "object to", "participate in", "benefit from"],
     answer: 1
   },
   {
-    question: "When placing an online order, customers must ______ exactly which size and colour they want.",
-    options: ["qualify", "specify", "engage", "analyse"],
-    answer: 1
-  },
-  {
-    question: "Before buying a laptop, you should check its technical ______, such as its processor speed, memory and storage capacity.",
-    options: ["applications", "qualifications", "specifications", "engagements"],
-    answer: 2
-  },
-  {
-    question: "This educational application was designed ______ for children with learning difficulties, rather than for the general public.",
-    options: ["personally", "effortlessly", "potentially", "specifically"],
+    question: "Under the school's new privacy regulations, students are strictly ______ sharing their classmates' personal information online without permission.",
+    options: ["praised for", "rewarded for", "accustomed to", "banned from"],
     answer: 3
   },
   {
-    question: "The sales team contacted several ______ customers who were interested in the products but had not bought anything yet.",
-    options: ["potential", "unqualified", "exemplary", "effortless"],
-    answer: 0
-  },
-  {
-    question: "Artificial intelligence has the potential ______ the way people work, study and communicate.",
-    options: ["changing", "to change", "change", "changed"],
-    answer: 1
-  },
-  {
-    question: "With proper guidance and encouragement, students can develop their abilities and ______ their full potential.",
-    options: ["specify", "conduct", "realise", "disqualify"],
+    question: "After spending several years travelling from country to country, James decided to ______ in a small town, buy a house and establish a permanent home. Fortunately, he soon learned to get on with his new neighbours.",
+    options: ["drop by", "move away", "settle down", "set off"],
     answer: 2
   },
   {
-    question: "The inexperienced students completed their scientific research ______ the guidance of an experienced professor.",
-    options: ["under", "at", "from", "into"],
+    question: "Although the hotel offers excellent amenities at affordable prices during the off-peak season, visitors should book their rooms ______ during major festivals because accommodation often sells out months before the events.",
+    options: ["well in advance", "at the last minute", "without preparation", "after the event"],
     answer: 0
   },
   {
-    question: "Our ______ showed us around the ancient town and explained the history of its famous buildings.",
-    options: ["financial analyst", "potential candidate", "personnel manager", "tour guide"],
+    question: "After showing us around the historic town, our tour guide offered to ______ at the railway station so that we could catch our train home.",
+    options: ["pick us up", "drop us off", "turn us down", "put us off"],
+    answer: 1
+  },
+  {
+    question: "In remote areas where public transportation is unavailable, many residents have no choice but to ______ private vehicles to travel to work or school.",
+    options: ["object to", "give up", "turn down", "rely on"],
     answer: 3
   },
   {
-    question: "Unsure about which career to choose, the student needed a guiding hand and asked her teacher for ______ on her future career.",
-    options: ["engagement", "guidance", "effortlessness", "exemplification"],
-    answer: 1
-  },
-  {
-    question: "AI-powered learning platforms can ______ lessons to suit each student's individual needs and personal preferences.",
-    options: ["exemplify", "disqualify", "personalise", "qualify"],
+    question: "Parents should ______ their children's online activities to ensure that they are exposed to age-appropriate content that supports cognitive development and encourages them to engage positively with their peers.",
+    options: ["turn a blind eye to", "lose track of", "keep an eye on", "pay no attention to"],
     answer: 2
   },
   {
-    question: "Don't ______ the teacher's comments ______. She is trying to help you improve your work, not to criticise you as a person.",
-    options: ["take - personally", "put - effortlessly", "make - specifically", "apply - personally"],
+    question: "By providing affordable transportation, the new bus network will help residents commute more easily, improve access to essential services and reduce social inequality. These improvements could ______ to their overall quality of life.",
+    options: ["pose a serious threat", "make a significant difference", "cause considerable damage", "give rise to further barriers"],
+    answer: 1
+  },
+  {
+    question: "Technological advancements have important ethical implications, including job displacement and privacy violations. Another major concern is ______, which occurs when false or inaccurate information is spread through digital platforms.",
+    options: ["misinformation", "cyberbullying", "social inequality", "cultural diversity"],
     answer: 0
   },
   {
-    question: "The hospital is facing a serious shortage of qualified medical ______, including doctors and nurses.",
-    options: ["appliances", "beneficiaries", "specifications", "personnel"],
+    question: "Many endangered languages are on the brink of extinction. Efforts to safeguard and revive them are essential for preserving cultural identity and maintaining a diverse linguistic heritage. Without such efforts, these languages may eventually vanish, or ______.",
+    options: ["evolve naturally", "gain popularity", "become more widespread", "cease to exist"],
     answer: 3
   },
   {
-    question: "Before drawing any conclusions, the financial analyst needs to ______ of the collected data.",
-    options: ["make an example", "conduct an analysis", "fulfil the potential", "increase the quality"],
+    question: "In many Asian cultures, bowing is a respectful gesture used to ______ gratitude or respect. However, certain gestures may be considered offensive in other cultures.",
+    options: ["conceal", "convey", "undermine", "reject"],
     answer: 1
   },
   {
-    question: "Regular physical exercise is ______ to your health because it strengthens your body and helps reduce stress.",
-    options: ["applicable", "exemplary", "beneficial", "engaging"],
+    question: "Even when people are not accustomed to unfamiliar cultural customs, they can often recognise when someone is genuinely happy. For example, they may be able to ______ an authentic smile ______ a forced one.",
+    options: ["prevent – from", "replace – with", "distinguish – from", "associate – with"],
     answer: 2
   },
   {
-    question: "A wealthy benefactor donated money to support poor students. As a student who received financial support from this donation, Anna was a ______ of the programme.",
-    options: ["beneficiary", "benefactor", "analyst", "personnel manager"],
+    question: "The television series features relatable characters whose everyday struggles and experiences are familiar to the audience. This helps keep viewers hooked throughout the series. The word 'relatable' is closest in meaning to ______.",
+    options: ["easy to identify with", "difficult to understand", "impossible to believe", "unlikely to attract attention"],
     answer: 0
+  },
+  {
+    question: "Online learning can complement traditional classroom instruction, but experts believe that, for young children, the benefits of face-to-face interaction generally ______ those of spending long periods in front of a screen.",
+    options: ["result from", "depend on", "give rise to", "outweigh"],
+    answer: 3
   }
 ]
 ;
@@ -377,7 +377,7 @@ usernameInput.addEventListener("input", setQuizAccess);
 setQuizAccess();
 
 // ⏱ timer
-let time=1200;
+let time=1500;
 let timer=setInterval(()=>{
   let m=Math.floor(time/60);
   let s=time%60;
